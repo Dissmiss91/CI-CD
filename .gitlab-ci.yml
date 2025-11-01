@@ -1,0 +1,15 @@
+stages:
+  - test
+
+cypress_tests:
+  image: cypress/base:18.16.0
+  stage: test
+  script:
+    - npm ci
+    - npm run test
+    - npm run report
+  artifacts:
+    when: always
+    paths:
+      - mochawesome-report/
+    expire_in: 1 week

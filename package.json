@@ -1,0 +1,20 @@
+{
+  "name": "digital-core-automation",
+  "version": "1.0.0",
+  "description": "Framework de automatización con Cypress y Mochawesome",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "report": "npx mochawesome-merge cypress/reports/*.json | npx mochawesome-report-generator"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.5.0",
+    "cypress-mochawesome-reporter": "^4.0.2",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.0.0",
+    "mochawesome-report-generator": "^6.3.0"
+  }
+}
